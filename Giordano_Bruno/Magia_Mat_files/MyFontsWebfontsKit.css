@@ -1,0 +1,35 @@
+/**
+ * @license
+ * MyFonts Webfont Build ID 3328499, 2017-01-07T16:59:42-0500
+ * 
+ * The fonts listed in this notice are subject to the End User License
+ * Agreement(s) entered into by the website owner. All other parties are 
+ * explicitly restricted from using the Licensed Webfonts(s).
+ * 
+ * You may obtain a valid license at the URLs below.
+ * 
+ * Webfont: MorrisGothic by HiH
+ * URL: http://www.myfonts.com/fonts/hihretrofonts/morris/gothic/
+ * Copyright: Copyright &#x00A9; 2007 HiH Retrofonts. All rights reserved. Original design by William Morris 1892 as &#x0022;Troy&#x0022; for his Kelmscott Press.
+ * 
+ * Webfont: MorrisInitialsOne by HiH
+ * URL: http://www.myfonts.com/fonts/hihretrofonts/morris/initials-one/
+ * Copyright: Copyright &#x00A9; 2007 HiH Retrofonts. All Rights Reserved. One of a number of sets of initial letters William Morris designed for his Kelmscott Press between 1890 and 1896.
+ * 
+ * 
+ * License: http://www.myfonts.com/viewlicense?type=web&buildid=3328499
+ * Licensed pageviews: 10,000
+ * 
+ * © 2017 MyFonts Inc
+*/
+
+
+/* @import must be at top of file, otherwise CSS will not work */
+@import url("//hello.myfonts.net/count/32c9f3");
+
+  
+@font-face {font-family: 'MorrisGothic';src: url('webfonts/32C9F3_0_0.eot');src: url('webfonts/32C9F3_0_0.eot?#iefix') format('embedded-opentype'),url('webfonts/32C9F3_0_0.woff2') format('woff2'),url('webfonts/32C9F3_0_0.woff') format('woff'),url('webfonts/32C9F3_0_0.ttf') format('truetype');}
+ 
+  
+@font-face {font-family: 'MorrisInitialsOne';src: url('webfonts/32C9F3_1_0.eot');src: url('webfonts/32C9F3_1_0.eot?#iefix') format('embedded-opentype'),url('webfonts/32C9F3_1_0.woff2') format('woff2'),url('webfonts/32C9F3_1_0.woff') format('woff'),url('webfonts/32C9F3_1_0.ttf') format('truetype');}
+ 
